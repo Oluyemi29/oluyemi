@@ -286,6 +286,86 @@ const HeroThree = () => {
                     duration: 1,
                   }}
                 >
+                  <Link href={"https://hovmart.com"}>
+                    <Card className="py-4">
+                      <CardHeader className="pb-0 pt-2 px-4 flex-col items-start">
+                        <p className="text-tiny uppercase font-bold">Hovmart</p>
+                        <small className="text-default-500 line-clamp-1">
+                          Hovmart is Nigeria`s premier real estate platform,
+                          connecting property seekers with their dream homes
+                          through a seamless, transparent experience. Thay have
+                          a mission to transform the real estate landscape in
+                          Nigeria with innovative solutions and exceptional
+                          service.
+                        </small>
+                      </CardHeader>
+                      <CardBody className="overflow-visible py-2 w-full">
+                        <Image
+                          alt="Card background"
+                          className="object-cover rounded-xl w-full"
+                          src="/hovmart.PNG"
+                          width={270}
+                          height={270}
+                        />
+                      </CardBody>
+                    </Card>
+                  </Link>
+                </motion.div>
+
+                <motion.div
+                  initial={{
+                    y: 300,
+                    opacity: 0,
+                  }}
+                  whileInView={{
+                    y: 0,
+                    opacity: 1,
+                  }}
+                  transition={{
+                    duration: 1,
+                  }}
+                >
+                  <Link href={"https://igbodate.com"}>
+                    <Card className="py-4">
+                      <CardHeader className="pb-0 pt-2 px-4 flex-col items-start">
+                        <p className="text-tiny uppercase font-bold">
+                          Igbodate
+                        </p>
+                        <small className="text-default-500 line-clamp-1">
+                          IgboDates was founded with a simple yet powerful
+                          mission: to help Igbo singles find meaningful
+                          connections while preserving and celebrating our rich
+                          cultural heritage. We understand the importance of
+                          cultural values in relationships and have created a
+                          platform that brings together tradition and modern
+                          technology.
+                        </small>
+                      </CardHeader>
+                      <CardBody className="overflow-visible py-2 w-full">
+                        <Image
+                          alt="Card background"
+                          className="object-cover rounded-xl w-full"
+                          src="/igbodate.PNG"
+                          width={270}
+                          height={270}
+                        />
+                      </CardBody>
+                    </Card>
+                  </Link>
+                </motion.div>
+                <motion.div
+                  initial={{
+                    y: 300,
+                    opacity: 0,
+                  }}
+                  whileInView={{
+                    y: 0,
+                    opacity: 1,
+                  }}
+                  transition={{
+                    duration: 1,
+                  }}
+                >
                   <Link href={"https://mvfarm.vercel.app"}>
                     <Card className="py-4">
                       <CardHeader className="pb-0 pt-2 px-4 flex-col items-start">

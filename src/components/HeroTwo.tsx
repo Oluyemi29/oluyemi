@@ -28,8 +28,8 @@ const HeroTwo = () => {
       <div className="flex justify-center items-center md:flex-row gap-10 flex-col-reverse  md:w-[90%] mx-auto w-[95%]">
         <motion.div
           initial={{
-            y:300,
-            opacity:0
+            y: 300,
+            opacity: 0,
           }}
           whileInView={{
             y: 0,
@@ -52,7 +52,7 @@ const HeroTwo = () => {
           <div className="flex gap-4 mt-8">
             <Button
               as={Link}
-              href={"/Oluyemi_Adedayo_Adedokun_Resume.pdf"}
+              href={"/Oluyemi-cv.pdf"}
               download={true}
               size="md"
               className="text-black px-7 bg-white "
