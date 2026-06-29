@@ -10,15 +10,15 @@ const HeroTwo = () => {
     <div id="aboutme" className="bg-faidblack relative w-full">
       <div className="absolute md:w-[90%] w-[90%] flex justify-evenly right-4 md:right-16 py-7 -my-14 bg-maincolor rounded-lg">
         <div className="flex flex-col justify-center items-center text-black">
-          <h1 className="font-bold text-xl">3+</h1>
+          <h1 className="font-bold text-xl">5+</h1>
           <p className="text-sm">Experience</p>
         </div>
         <div className="flex flex-col justify-center items-center text-black">
-          <h1 className="font-bold text-xl">124+</h1>
+          <h1 className="font-bold text-xl">96+</h1>
           <p className="text-sm">Projects</p>
         </div>
         <div className="flex flex-col justify-center items-center text-black">
-          <h1 className="font-bold text-xl">96+</h1>
+          <h1 className="font-bold text-xl">66+</h1>
           <p className="text-sm">Satisfied Client</p>
         </div>
       </div>
